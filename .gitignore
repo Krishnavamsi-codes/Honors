@@ -1,0 +1,8 @@
+checkpoints/
+datasets/
+results/
+*.pt
+*.pth
+*.ckpt
+*.log
+__pycache__/
